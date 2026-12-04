@@ -1,0 +1,9 @@
+{
+  "name": "duel-arena",
+  "version": "1.0.0",
+  "description": "1v1 first-person duel FPS (browser client + zero-dependency Node server)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
